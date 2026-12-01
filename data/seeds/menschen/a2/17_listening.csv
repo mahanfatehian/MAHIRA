@@ -16,3 +16,16 @@ In München müssen Sie umsteigen. Das Umsteigen dauert nur zehn Minuten.,Was mu
 "Gibt es einen direkten Zug? - Nein, Sie müssen einmal umsteigen.",Ist die Verbindung direkt?,Nein.,Ja.,Nur am Sonntag.,Nur mit dem Bus.,"Is there a direct train? - No, you have to change once.",Nein answers the question.
 Bitte halten Sie den Ausweis bereit. Ohne Ausweis geht es nicht über die Grenze.,Was soll man bereithalten?,Den Ausweis.,Den Koffer.,Die Fernbedienung.,Die Quittung.,Please have your identity card ready. Without it you cannot cross the border.,Ausweis is the document.
 Wir sind trotz der Verspätung pünktlich im Hotel angekommen.,Wie sind sie im Hotel angekommen?,Pünktlich.,Zu spät.,Gar nicht.,Ohne Koffer.,Despite the delay we arrived at the hotel on time.,pünktlich is the result.
+Wir brauchen den Anschluss. Es ist neu.,Was brauchen sie?,Den Anschluss.,seat,luggage,conductor,We need the connection. It is new.,Listen for Anschluss.
+Wir brauchen den Sitzplatz. Es ist neu.,Was brauchen sie?,Den Sitzplatz.,connection,luggage,conductor,We need the seat. It is new.,Listen for Sitzplatz.
+Wir brauchen das Gepäck. Es ist neu.,Was brauchen sie?,Das Gepäck.,connection,seat,conductor,We need the luggage. It is new.,Listen for Gepäck.
+Wir brauchen den Schaffner. Es ist neu.,Was brauchen sie?,Den Schaffner.,connection,seat,luggage,We need the conductor. It is new.,Listen for Schaffner.
+Wir brauchen den Fahrplan. Es ist neu.,Was brauchen sie?,Den Fahrplan.,connection,seat,luggage,We need the timetable. It is new.,Listen for Fahrplan.
+Wir brauchen den Waggon. Es ist neu.,Was brauchen sie?,Den Waggon.,connection,seat,luggage,We need the carriage. It is new.,Listen for Waggon.
+Ich möchte einsteigen. Hast du Zeit?,Was möchte die Person?,Einsteigen.,connection,seat,luggage,I would like to board. Do you have time?,The infinitive is einsteigen.
+Ich möchte aussteigen. Hast du Zeit?,Was möchte die Person?,Aussteigen.,connection,seat,luggage,I would like to get off. Do you have time?,The infinitive is aussteigen.
+Ich möchte reservieren. Hast du Zeit?,Was möchte die Person?,Reservieren.,connection,seat,luggage,I would like to reserve. Do you have time?,The infinitive is reservieren.
+Das finde ich eng. Und du?,Wie findet die Person das?,Eng.,connection,seat,luggage,I find that cramped. And you?,The adjective is eng.
+Das finde ich bequem. Und du?,Wie findet die Person das?,Bequem.,connection,seat,luggage,I find that comfortable. And you?,The adjective is bequem.
+Das finde ich international. Und du?,Wie findet die Person das?,International.,connection,seat,luggage,I find that international. And you?,The adjective is international.
+Das finde ich günstig. Und du?,Wie findet die Person das?,Günstig.,connection,seat,luggage,I find that favourable. And you?,The adjective is günstig.
