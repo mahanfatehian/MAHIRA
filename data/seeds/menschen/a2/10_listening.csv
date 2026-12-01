@@ -29,3 +29,16 @@ text,question,answer,distractor1,distractor2,distractor3,translation,tip
 "Bitte räum das Geschirr vom Tisch ab, wenn du mit dem Frühstück fertig bist!",Was soll die Person nach dem Essen tun?,Teller und Tassen in die Küche räumen,Noch mehr Kaffee kochen,Einen neuen Tisch kaufen,Den Müll nach draußen bringen,"Please clear the dishes from the table when you are done with breakfast!"
 "Wir würden gern zahlen. Akzeptieren Sie auch Kreditkarten oder muss ich bar bezahlen?",Was möchte der Gast wissen?,Ob er mit der Karte bezahlen darf,Wo der nächste Geldautomat ist,Ob er noch ein Dessert bestellen kann,Wie viel Trinkgeld normal ist,"We would like to pay. Do you also accept credit cards or do I have to pay in cash?"
 "Schön, dass wir mal wieder zusammen essen gehen! Das letzte Mal ist schon drei Monate her.",Warum ist die Frau glücklich?,Weil sie endlich wieder zusammen im Restaurant sind,Weil sie selbst kochen darf,Weil das Essen nicht viel kostet,Weil sie abnehmen möchte,"Nice that we are going out to eat together again! The last time was already three months ago."
+Wir brauchen die Beilage. Es ist neu.,Was brauchen sie?,Die Beilage.,cutlery,to pay,spicy,We need the side dish. It is new.,Listen for Beilage.
+Wir brauchen das Besteck. Es ist neu.,Was brauchen sie?,Das Besteck.,side dish,to pay,spicy,We need the cutlery. It is new.,Listen for Besteck.
+Ich möchte bezahlen. Hast du Zeit?,Was möchte die Person?,Bezahlen.,side dish,cutlery,spicy,I would like to pay. Do you have time?,The infinitive is bezahlen.
+Das finde ich scharf. Und du?,Wie findet die Person das?,Scharf.,side dish,cutlery,to pay,I find that spicy. And you?,The adjective is scharf.
+Das finde ich mild. Und du?,Wie findet die Person das?,Mild.,side dish,cutlery,to pay,I find that mild. And you?,The adjective is mild.
+Das finde ich frisch. Und du?,Wie findet die Person das?,Frisch.,side dish,cutlery,to pay,I find that fresh. And you?,The adjective is frisch.
+Wir brauchen den Nachtisch. Es ist neu.,Was brauchen sie?,Den Nachtisch.,side dish,cutlery,to pay,We need the dessert. It is new.,Listen for Nachtisch.
+Wir brauchen die Soße. Es ist neu.,Was brauchen sie?,Die Soße.,side dish,cutlery,to pay,We need the sauce. It is new.,Listen for Soße.
+Wir brauchen das Gewürz. Es ist neu.,Was brauchen sie?,Das Gewürz.,side dish,cutlery,to pay,We need the spice. It is new.,Listen for Gewürz.
+Wir brauchen den Korkenzieher. Es ist neu.,Was brauchen sie?,Den Korkenzieher.,side dish,cutlery,to pay,We need the corkscrew. It is new.,Listen for Korkenzieher.
+Ich möchte anrichten. Hast du Zeit?,Was möchte die Person?,Anrichten.,side dish,cutlery,to pay,I would like to plate. Do you have time?,The infinitive is anrichten.
+Das finde ich knusprig. Und du?,Wie findet die Person das?,Knusprig.,side dish,cutlery,to pay,I find that crispy. And you?,The adjective is knusprig.
+Das finde ich salzig. Und du?,Wie findet die Person das?,Salzig.,side dish,cutlery,to pay,I find that salty. And you?,The adjective is salzig.
