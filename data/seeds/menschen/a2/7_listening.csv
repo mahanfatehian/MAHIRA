@@ -29,3 +29,16 @@ Im Forum gibt es viele gute Tipps zum Thema Abnehmen.,Wo findet man die Ratschl�
 Du siehst müde aus. Du solltest heute früher schlafen gehen.,Warum gibt die Person diesen Rat?,Weil der andere müde aussieht,Weil das Wetter schön ist,Weil heute Sonntag ist,Weil der Film spannend ist,You look tired. You should go to bed earlier today.,'müde aussehen' prompts the advice 'früher schlafen gehen'.
 "Könnten Sie mir bitte zeigen, wie dieses Fitnessgerät funktioniert?",Wo findet dieses Gespräch statt?,Im Fitness-Studio,In einer Bäckerei,In der Postfiliale,Im Kleidergeschäft,Could you please show me how this fitness machine works?,'Fitnessgerät' places the conversation in a gym.
 "Mein Arzt sagt, ich sollte jeden Tag mindestens dreißig Minuten laufen.",Wer hat diesen Ratschlag gegeben?,Der Arzt,Der Nachbar,Der Briefträger,Der Verkäufer,My doctor says I should walk/run at least thirty minutes every day.,Listen for 'Mein Arzt sagt' at the beginning of the sentence.
+Wir brauchen das Training. Es ist neu.,Was brauchen sie?,Das Training.,team,sports hall,ball,We need the training. It is new.,Listen for Training.
+Wir brauchen die Mannschaft. Es ist neu.,Was brauchen sie?,Die Mannschaft.,training,sports hall,ball,We need the team. It is new.,Listen for Mannschaft.
+Wir brauchen die Halle. Es ist neu.,Was brauchen sie?,Die Halle.,training,team,ball,We need the sports hall. It is new.,Listen for Halle.
+Wir brauchen den Ball. Es ist neu.,Was brauchen sie?,Den Ball.,training,team,sports hall,We need the ball. It is new.,Listen for Ball.
+Wir brauchen den Sieg. Es ist neu.,Was brauchen sie?,Den Sieg.,training,team,sports hall,We need the win. It is new.,Listen for Sieg.
+Wir brauchen die Niederlage. Es ist neu.,Was brauchen sie?,Die Niederlage.,training,team,sports hall,We need the defeat. It is new.,Listen for Niederlage.
+Ich möchte gewinnen. Hast du Zeit?,Was möchte die Person?,Gewinnen.,training,team,sports hall,I would like to win. Do you have time?,The infinitive is gewinnen.
+Ich möchte verlieren. Hast du Zeit?,Was möchte die Person?,Verlieren.,training,team,sports hall,I would like to lose. Do you have time?,The infinitive is verlieren.
+Das finde ich fit. Und du?,Wie findet die Person das?,Fit.,training,team,sports hall,I find that fit. And you?,The adjective is fit.
+Das finde ich sportlich. Und du?,Wie findet die Person das?,Sportlich.,training,team,sports hall,I find that sporty. And you?,The adjective is sportlich.
+Das finde ich verletzt. Und du?,Wie findet die Person das?,Verletzt.,training,team,sports hall,I find that injured. And you?,The adjective is verletzt.
+Wir brauchen den Schiedsrichter. Es ist neu.,Was brauchen sie?,Den Schiedsrichter.,training,team,sports hall,We need the referee. It is new.,Listen for Schiedsrichter.
+Wir brauchen das Tor. Es ist neu.,Was brauchen sie?,Das Tor.,training,team,sports hall,We need the goal. It is new.,Listen for Tor.
