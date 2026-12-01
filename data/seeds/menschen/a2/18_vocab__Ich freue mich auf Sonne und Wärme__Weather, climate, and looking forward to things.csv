@@ -13,3 +13,16 @@ verb,scheinen,-,-,"scheint, hat geschienen.",-,to shine,Die Sonne scheint.,The s
 adjective,warm,-,-,Adjective.,-,warm,Im Sommer ist es warm.,In summer it is warm.,Ein warmer Tag.,A warm day.
 adjective,kalt,-,-,Adjective.,-,cold,Es ist zu kalt zum Wandern.,It is too cold for hiking.,Ein kalter Wind.,A cold wind.
 adjective,kühl,-,-,Adjective.,-,cool,Im Herbst wird es kühl.,In autumn it gets cool.,Ein kühler Abend.,A cool evening.
+noun,Gewitter,das,n,Neuter noun.,Gewitter,thunderstorm,Das Gewitter ist heute wichtig.,The thunderstorm is important today.,Wir sprechen über das Gewitter.,We are talking about the thunderstorm.
+noun,Wetterbericht,der,m,Masculine noun.,Wetterberichte,weather report,Der Wetterbericht ist heute wichtig.,The weather report is important today.,Wir sprechen über den Wetterbericht.,We are talking about the weather report.
+noun,Nebel,der,m,Masculine noun.,-,fog,Der Nebel ist heute wichtig.,The fog is important today.,Wir sprechen über den Nebel.,We are talking about the fog.
+noun,Sturm,der,m,Masculine noun.,Stürme,storm,Der Sturm ist heute wichtig.,The storm is important today.,Wir sprechen über den Sturm.,We are talking about the storm.
+verb,frieren,-,-,Use the infinitive after möchte or kann.,-,to be cold,Ich möchte frieren.,I would like to be cold.,Kannst du frieren?,Can you be cold?
+adjective,sonnig,-,-,"Not a noun, so no article.",-,sunny,Das finde ich sonnig.,I find that sunny.,Heute ist es sonnig.,Today it is sunny.
+adjective,bewölkt,-,-,"Not a noun, so no article.",-,cloudy,Das finde ich bewölkt.,I find that cloudy.,Heute ist es bewölkt.,Today it is cloudy.
+adjective,nass,-,-,"Not a noun, so no article.",-,wet,Das finde ich nass.,I find that wet.,Heute ist es nass.,Today it is wet.
+noun,Hagel,der,m,Masculine noun.,-,hail,Der Hagel ist heute wichtig.,The hail is important today.,Wir sprechen über den Hagel.,We are talking about the hail.
+noun,Frost,der,m,Masculine noun.,-,frost,Der Frost ist heute wichtig.,The frost is important today.,Wir sprechen über den Frost.,We are talking about the frost.
+noun,Schauer,der,m,Masculine noun.,Schauer,shower,Der Schauer ist heute wichtig.,The shower is important today.,Wir sprechen über den Schauer.,We are talking about the shower.
+noun,Vorhersage,die,f,Feminine noun.,Vorhersagen,forecast,Die Vorhersage ist heute wichtig.,The forecast is important today.,Wir sprechen über die Vorhersage.,We are talking about the forecast.
+adjective,schwül,-,-,"Not a noun, so no article.",-,humid,Das finde ich schwül.,I find that humid.,Heute ist es schwül.,Today it is humid.
