@@ -11,3 +11,16 @@ test_text,answer,test_verb,tip,meaning,grammar_tip
 "Die Bewerbung, null ich geschickt habe, war kurz. (that)",die,schicken,die as object,The application that I sent was short.,die ich geschickt habe.
 "Menschen, null gern im Team arbeiten, passen hierher. (who)",die,arbeiten,die for plural,People who like working in a team fit in here.,plural relative pronoun die.
 "Der Chef, null uns eingestellt hat, ist neu. (who)",der,einstellen,der as subject,The boss who hired us is new.,der uns eingestellt hat.
+Wir brauchen den null. (CV),Lebenslauf,brauchen,the gap is the noun,We need the CV.,den Lebenslauf
+Wir brauchen das null. (interview / conversation),Gespräch,brauchen,the gap is the noun,We need the interview / conversation.,das Gespräch
+Wir brauchen die null. (position),Stelle,brauchen,the gap is the noun,We need the position.,die Stelle
+Wir brauchen das null. (salary),Gehalt,brauchen,the gap is the noun,We need the salary.,das Gehalt
+Wir brauchen die null. (experience),Erfahrung,brauchen,the gap is the noun,We need the experience.,die Erfahrung
+Wir brauchen den null. (employer),Arbeitgeber,brauchen,the gap is the noun,We need the employer.,den Arbeitgeber
+Ich möchte heute null. (to apply),bewerben,bewerben,infinitive after möchte,I would like to apply today.,möchte bewerben
+Das finde ich null. (suitable),geeignet,finden,adjective after finden,I find that suitable.,geeignet
+Das finde ich null. (reliable),zuverlässig,finden,adjective after finden,I find that reliable.,zuverlässig
+Das finde ich null. (in writing),schriftlich,finden,adjective after finden,I find that in writing.,schriftlich
+Das finde ich null. (oral),mündlich,finden,adjective after finden,I find that oral.,mündlich
+Wir brauchen das null. (certificate),Zeugnis,brauchen,the gap is the noun,We need the certificate.,das Zeugnis
+Wir brauchen die null. (probation period),Probezeit,brauchen,the gap is the noun,We need the probation period.,die Probezeit

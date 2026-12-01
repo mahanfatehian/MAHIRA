@@ -11,3 +11,16 @@ text,question,answer,distractor1,distractor2,distractor3,translation,tip
 "Das Büro, das ich suche, soll hell sein. Dunkle Räume mag ich nicht.",Wie soll das Büro sein?,Hell,Dunkel,Im Keller,Ohne Fenster und klein,The office that I am looking for should be bright. I do not like dark rooms.,das ich suche.
 "Die Kollegin, die ich gefragt habe, war freundlich und hat mir den Weg erklärt.",Wie war die Kollegin?,Freundlich,Unfreundlich,Nicht da,Sie hat nicht geantwortet,The colleague whom I asked was friendly and explained the way to me.,die ich gefragt habe.
 "Ein Beruf, der viele Chancen hat, ist nicht automatisch der richtige. Er muss auch zu dir passen.",Was muss ein Beruf außerdem?,Zu dir passen,Nur viele Chancen haben,Langweilig sein,Weit weg sein,A profession that has many opportunities is not automatically the right one. It also has to suit you.,zu dir passen.
+Wir brauchen den Lebenslauf. Es ist neu.,Was brauchen sie?,Den Lebenslauf.,interview / conversation,position,salary,We need the CV. It is new.,Listen for Lebenslauf.
+Wir brauchen das Gespräch. Es ist neu.,Was brauchen sie?,Das Gespräch.,CV,position,salary,We need the interview / conversation. It is new.,Listen for Gespräch.
+Wir brauchen die Stelle. Es ist neu.,Was brauchen sie?,Die Stelle.,CV,interview / conversation,salary,We need the position. It is new.,Listen for Stelle.
+Wir brauchen das Gehalt. Es ist neu.,Was brauchen sie?,Das Gehalt.,CV,interview / conversation,position,We need the salary. It is new.,Listen for Gehalt.
+Wir brauchen die Erfahrung. Es ist neu.,Was brauchen sie?,Die Erfahrung.,CV,interview / conversation,position,We need the experience. It is new.,Listen for Erfahrung.
+Wir brauchen den Arbeitgeber. Es ist neu.,Was brauchen sie?,Den Arbeitgeber.,CV,interview / conversation,position,We need the employer. It is new.,Listen for Arbeitgeber.
+Ich möchte bewerben. Hast du Zeit?,Was möchte die Person?,Bewerben.,CV,interview / conversation,position,I would like to apply. Do you have time?,The infinitive is bewerben.
+Das finde ich geeignet. Und du?,Wie findet die Person das?,Geeignet.,CV,interview / conversation,position,I find that suitable. And you?,The adjective is geeignet.
+Das finde ich zuverlässig. Und du?,Wie findet die Person das?,Zuverlässig.,CV,interview / conversation,position,I find that reliable. And you?,The adjective is zuverlässig.
+Das finde ich schriftlich. Und du?,Wie findet die Person das?,Schriftlich.,CV,interview / conversation,position,I find that in writing. And you?,The adjective is schriftlich.
+Das finde ich mündlich. Und du?,Wie findet die Person das?,Mündlich.,CV,interview / conversation,position,I find that oral. And you?,The adjective is mündlich.
+Wir brauchen das Zeugnis. Es ist neu.,Was brauchen sie?,Das Zeugnis.,CV,interview / conversation,position,We need the certificate. It is new.,Listen for Zeugnis.
+Wir brauchen die Probezeit. Es ist neu.,Was brauchen sie?,Die Probezeit.,CV,interview / conversation,position,We need the probation period. It is new.,Listen for Probezeit.
