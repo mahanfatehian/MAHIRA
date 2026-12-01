@@ -16,3 +16,16 @@ Die Sendung für Frau Berger wird morgen zugestellt.,Wann wird die Sendung zuges
 Der Empfänger wohnt nicht hier. Die Adresse ist falsch.,Was ist das Problem?,Die Adresse ist falsch.,Die Marke fehlt.,Der Karton ist offen.,Der Krimi ist zu lang.,The recipient does not live here. The address is wrong.,falsch names the problem.
 Am Schalter werden heute nur kleine Pakete angenommen.,Welche Pakete werden angenommen?,Nur kleine Pakete.,Nur Briefe ohne Marke.,Nur Geschenke.,Gar keine.,Only small parcels are accepted at the counter today.,nur kleine is the limit.
 "Ist das Päckchen schon frankiert? - Ja, die Marke klebt oben rechts.",Wo klebt die Marke?,Oben rechts.,Unten links.,Auf der Quittung.,Im Briefkasten.,"Is the small parcel already stamped? - Yes, the stamp is at the top right.",oben rechts is the place.
+Wir brauchen das Einschreiben. Es ist neu.,Was brauchen sie?,Das Einschreiben.,dispatch,customs,receipt / reception,We need the registered letter. It is new.,Listen for Einschreiben.
+Wir brauchen den Versand. Es ist neu.,Was brauchen sie?,Den Versand.,registered letter,customs,receipt / reception,We need the dispatch. It is new.,Listen for Versand.
+Wir brauchen den Zoll. Es ist neu.,Was brauchen sie?,Den Zoll.,registered letter,dispatch,receipt / reception,We need the customs. It is new.,Listen for Zoll.
+Wir brauchen den Empfang. Es ist neu.,Was brauchen sie?,Den Empfang.,registered letter,dispatch,customs,We need the receipt / reception. It is new.,Listen for Empfang.
+Wir brauchen den Absender. Es ist neu.,Was brauchen sie?,Den Absender.,registered letter,dispatch,customs,We need the sender. It is new.,Listen for Absender.
+Wir brauchen den Umschlag. Es ist neu.,Was brauchen sie?,Den Umschlag.,registered letter,dispatch,customs,We need the envelope. It is new.,Listen for Umschlag.
+Wir brauchen das Paketband. Es ist neu.,Was brauchen sie?,Das Paketband.,registered letter,dispatch,customs,We need the parcel tape. It is new.,Listen for Paketband.
+Ich möchte abholen. Hast du Zeit?,Was möchte die Person?,Abholen.,registered letter,dispatch,customs,I would like to collect. Do you have time?,The infinitive is abholen.
+Ich möchte versiegeln. Hast du Zeit?,Was möchte die Person?,Versiegeln.,registered letter,dispatch,customs,I would like to seal. Do you have time?,The infinitive is versiegeln.
+Das finde ich eilig. Und du?,Wie findet die Person das?,Eilig.,registered letter,dispatch,customs,I find that urgent. And you?,The adjective is eilig.
+Das finde ich schwer. Und du?,Wie findet die Person das?,Schwer.,registered letter,dispatch,customs,I find that heavy. And you?,The adjective is schwer.
+Das finde ich leicht. Und du?,Wie findet die Person das?,Leicht.,registered letter,dispatch,customs,I find that light. And you?,The adjective is leicht.
+Das finde ich offen. Und du?,Wie findet die Person das?,Offen.,registered letter,dispatch,customs,I find that open. And you?,The adjective is offen.

@@ -34,3 +34,16 @@ test_text,answer,test_verb,tip,meaning,grammar_tip
 "Die Deutschen essen viel Fleisch, null Fisch. (but)",aber,essen,"Coordinating conjunction.","The Germans eat a lot of meat, but fish.","'aber' connects and contrasts without changing word order."
 "Sie trinkt Kaffee null Milch und Zucker. (with)",mit,trinken,"Preposition 'mit' takes the dative.","She drinks coffee with milk and sugar.","mit + dative (used here without articles)."
 "Wir essen heute Abend vegetarisch, null wir Fleisch nicht mögen.",weil,mögen,"Conjunction for reason.","We are eating vegetarian tonight because we don't like meat.","'weil' sends the verb to the end (unlike 'denn')."
+Wir brauchen die null. (side dish),Beilage,brauchen,the gap is the noun,We need the side dish.,die Beilage
+Wir brauchen das null. (cutlery),Besteck,brauchen,the gap is the noun,We need the cutlery.,das Besteck
+Ich möchte heute null. (to pay),bezahlen,bezahlen,infinitive after möchte,I would like to pay today.,möchte bezahlen
+Das finde ich null. (spicy),scharf,finden,adjective after finden,I find that spicy.,scharf
+Das finde ich null. (mild),mild,finden,adjective after finden,I find that mild.,mild
+Das finde ich null. (fresh),frisch,finden,adjective after finden,I find that fresh.,frisch
+Wir brauchen den null. (dessert),Nachtisch,brauchen,the gap is the noun,We need the dessert.,den Nachtisch
+Wir brauchen die null. (sauce),Soße,brauchen,the gap is the noun,We need the sauce.,die Soße
+Wir brauchen das null. (spice),Gewürz,brauchen,the gap is the noun,We need the spice.,das Gewürz
+Wir brauchen den null. (corkscrew),Korkenzieher,brauchen,the gap is the noun,We need the corkscrew.,den Korkenzieher
+Ich möchte heute null. (to plate),anrichten,anrichten,infinitive after möchte,I would like to plate today.,möchte anrichten
+Das finde ich null. (crispy),knusprig,finden,adjective after finden,I find that crispy.,knusprig
+Das finde ich null. (salty),salzig,finden,adjective after finden,I find that salty.,salzig

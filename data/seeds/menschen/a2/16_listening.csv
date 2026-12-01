@@ -16,3 +16,16 @@ Ihr Schlüssel liegt an der Rezeption. Das Zimmer ist im zweiten Stock.,Wo liegt
 "Darf ich fragen, ob das Zimmer zur Straße ruhig ist?",Wonach fragt der Gast?,Ob das Zimmer ruhig ist.,Ob das Frühstück teuer ist.,Ob der Zug pünktlich ist.,Ob der Brief ankommt.,May I ask whether the room facing the street is quiet?,ob introduces the question.
 Die Reservierung gilt nur bis achtzehn Uhr. Danach ist das Zimmer frei.,Bis wann gilt die Reservierung?,Bis achtzehn Uhr.,Bis morgen.,Bis zum Frühstück.,Gar nicht.,The reservation is valid only until six p.m. After that the room is free.,bis achtzehn Uhr is the limit.
 "Bitte melden Sie sich links an der Rezeption, nicht am Aufzug.",Wo soll man sich melden?,An der Rezeption.,Am Aufzug.,Im zweiten Stock.,Am Briefkasten.,"Please check in at reception on the left, not at the lift.",nicht am Aufzug rules out the lift.
+Wir brauchen die Übernachtung. Es ist neu.,Was brauchen sie?,Die Übernachtung.,minibar,wifi,towel,We need the overnight stay. It is new.,Listen for Übernachtung.
+Wir brauchen die Minibar. Es ist neu.,Was brauchen sie?,Die Minibar.,overnight stay,wifi,towel,We need the minibar. It is new.,Listen for Minibar.
+Wir brauchen das WLAN. Es ist neu.,Was brauchen sie?,Das WLAN.,overnight stay,minibar,towel,We need the wifi. It is new.,Listen for WLAN.
+Wir brauchen das Handtuch. Es ist neu.,Was brauchen sie?,Das Handtuch.,overnight stay,minibar,wifi,We need the towel. It is new.,Listen for Handtuch.
+Wir brauchen die Etage. Es ist neu.,Was brauchen sie?,Die Etage.,overnight stay,minibar,wifi,We need the floor. It is new.,Listen for Etage.
+Wir brauchen das Nachbarzimmer. Es ist neu.,Was brauchen sie?,Das Nachbarzimmer.,overnight stay,minibar,wifi,We need the next-door room. It is new.,Listen for Nachbarzimmer.
+Wir brauchen die Rechnung. Es ist neu.,Was brauchen sie?,Die Rechnung.,overnight stay,minibar,wifi,We need the bill. It is new.,Listen for Rechnung.
+Ich möchte stornieren. Hast du Zeit?,Was möchte die Person?,Stornieren.,overnight stay,minibar,wifi,I would like to cancel a booking. Do you have time?,The infinitive is stornieren.
+Ich möchte anreisen. Hast du Zeit?,Was möchte die Person?,Anreisen.,overnight stay,minibar,wifi,I would like to arrive. Do you have time?,The infinitive is anreisen.
+Ich möchte abreisen. Hast du Zeit?,Was möchte die Person?,Abreisen.,overnight stay,minibar,wifi,I would like to depart. Do you have time?,The infinitive is abreisen.
+Das finde ich sauber. Und du?,Wie findet die Person das?,Sauber.,overnight stay,minibar,wifi,I find that clean. And you?,The adjective is sauber.
+Das finde ich schmutzig. Und du?,Wie findet die Person das?,Schmutzig.,overnight stay,minibar,wifi,I find that dirty. And you?,The adjective is schmutzig.
+Das finde ich hell. Und du?,Wie findet die Person das?,Hell.,overnight stay,minibar,wifi,I find that bright. And you?,The adjective is hell.

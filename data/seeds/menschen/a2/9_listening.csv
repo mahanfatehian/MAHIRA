@@ -29,3 +29,16 @@ Nach meiner Bewerbung wurde ich sofort zu einem Vorstellungsgespräch eingeladen
 In einer großen Fabrik arbeiten Arbeiter in der Produktion und Angestellte im Büro eng zusammen.,Wer arbeitet in der Fabrik zusammen?,Arbeiter in der Halle und Angestellte im Büro,Ärzte und Krankenschwestern,Lehrer und Schüler,Kellner und Köche im Restaurant,"In a large factory, workers in production and salaried employees in the office work closely together.",
 Wir suchen eine zuverlässige Mitarbeiterin mit gutem Englisch und freundlichem Kontakt zu unseren Kunden.,Welche Eigenschaften soll die neue Mitarbeiterin haben?,Sie soll gut Englisch sprechen und freundlich zu Kunden sein.,Sie soll einen großen Lastwagen fahren können.,Sie soll am Wochenende Maschinen reparieren.,Sie soll zehn Jahre Erfahrung als Ärztin haben.,We are looking for a reliable employee with good English and friendly contact with our customers.,
 "Mein Bruder sucht eine Festanstellung mit fester Arbeitszeit, damit er abends immer Zeit für seine Familie hat.",Warum wünscht sich der Bruder feste Arbeitszeiten?,Damit er jeden Abend bei seiner Familie sein kann,Weil er abends noch in einer Bar arbeiten will,Weil er nachts gern im Büro schläft,Weil er kein eigenes Auto hat,My brother is looking for a permanent position with fixed hours so that he always has time for his family in the evening.,
+Wir brauchen die Fabrik. Es ist neu.,Was brauchen sie?,Die Fabrik.,shift,colleague,robot,We need the factory. It is new.,Listen for Fabrik.
+Wir brauchen die Schicht. Es ist neu.,Was brauchen sie?,Die Schicht.,factory,colleague,robot,We need the shift. It is new.,Listen for Schicht.
+Wir brauchen den Kollege. Es ist neu.,Was brauchen sie?,Den Kollege.,factory,shift,robot,We need the colleague. It is new.,Listen for Kollege.
+Wir brauchen den Roboter. Es ist neu.,Was brauchen sie?,Den Roboter.,factory,shift,colleague,We need the robot. It is new.,Listen for Roboter.
+Wir brauchen die Werkstatt. Es ist neu.,Was brauchen sie?,Die Werkstatt.,factory,shift,colleague,We need the workshop. It is new.,Listen for Werkstatt.
+Ich möchte bedienen. Hast du Zeit?,Was möchte die Person?,Bedienen.,factory,shift,colleague,I would like to operate. Do you have time?,The infinitive is bedienen.
+Ich möchte reparieren. Hast du Zeit?,Was möchte die Person?,Reparieren.,factory,shift,colleague,I would like to repair. Do you have time?,The infinitive is reparieren.
+Das finde ich technisch. Und du?,Wie findet die Person das?,Technisch.,factory,shift,colleague,I find that technical. And you?,The adjective is technisch.
+Das finde ich automatisch. Und du?,Wie findet die Person das?,Automatisch.,factory,shift,colleague,I find that automatic. And you?,The adjective is automatisch.
+Das finde ich laut. Und du?,Wie findet die Person das?,Laut.,factory,shift,colleague,I find that loud. And you?,The adjective is laut.
+Das finde ich sauber. Und du?,Wie findet die Person das?,Sauber.,factory,shift,colleague,I find that clean. And you?,The adjective is sauber.
+Wir brauchen den Schichtleiter. Es ist neu.,Was brauchen sie?,Den Schichtleiter.,factory,shift,colleague,We need the shift supervisor. It is new.,Listen for Schichtleiter.
+Ich möchte einstellen. Hast du Zeit?,Was möchte die Person?,Einstellen.,factory,shift,colleague,I would like to hire / adjust. Do you have time?,The infinitive is einstellen.
