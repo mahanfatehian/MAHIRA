@@ -49,3 +49,53 @@ test_text,answer,test_verb,tip,meaning,grammar_tip
 "Passt null die Größe? (you, formal)","Ihnen","Sie","Dative pronoun for 'passen'","Does the size fit you?","passen takes Dativ: Sie -> Ihnen."
 "Ich ziehe den Pullover null. (anziehen)","an","anziehen","Separable prefix","I am putting on the sweater.","Separable verb: anziehen -> ziehe ... an."
 "Das T-Shirt ist null eng. Das T-Shirt ist bequem. (not)","nicht","nicht","Negation","The T-shirt is not tight. The T-shirt is comfortable.","Negation: nicht eng."
+"null Pullover findest du besser? (Which, m)",Welchen,finden,accusative question word,Which jumper do you like better?,finden takes the accusative: Welchen Pullover.
+"Ich finde null Pullover hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this jumper comfortable.,Accusative m: diesen.
+"null Mantel findest du besser? (Which, m)",Welchen,finden,accusative question word,Which coat do you like better?,finden takes the accusative: Welchen Mantel.
+"Ich finde null Mantel hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this coat comfortable.,Accusative m: diesen.
+"null Schal findest du besser? (Which, m)",Welchen,finden,accusative question word,Which scarf do you like better?,finden takes the accusative: Welchen Schal.
+"Ich finde null Schal hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this scarf comfortable.,Accusative m: diesen.
+"null Gürtel findest du besser? (Which, m)",Welchen,finden,accusative question word,Which belt do you like better?,finden takes the accusative: Welchen Gürtel.
+"Ich finde null Gürtel hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this belt comfortable.,Accusative m: diesen.
+"null Anzug findest du besser? (Which, m)",Welchen,finden,accusative question word,Which suit do you like better?,finden takes the accusative: Welchen Anzug.
+"Ich finde null Anzug hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this suit comfortable.,Accusative m: diesen.
+"null Hut findest du besser? (Which, m)",Welchen,finden,accusative question word,Which hat do you like better?,finden takes the accusative: Welchen Hut.
+"Ich finde null Hut hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this hat comfortable.,Accusative m: diesen.
+"null Handschuh findest du besser? (Which, m)",Welchen,finden,accusative question word,Which glove do you like better?,finden takes the accusative: Welchen Handschuh.
+"Ich finde null Handschuh hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this glove comfortable.,Accusative m: diesen.
+"null Stiefel findest du besser? (Which, m)",Welchen,finden,accusative question word,Which boot do you like better?,finden takes the accusative: Welchen Stiefel.
+"Ich finde null Stiefel hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this boot comfortable.,Accusative m: diesen.
+"null Ring findest du besser? (Which, m)",Welchen,finden,accusative question word,Which ring do you like better?,finden takes the accusative: Welchen Ring.
+"Ich finde null Ring hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this ring comfortable.,Accusative m: diesen.
+"null Knopf findest du besser? (Which, m)",Welchen,finden,accusative question word,Which button do you like better?,finden takes the accusative: Welchen Knopf.
+"Ich finde null Knopf hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this button comfortable.,Accusative m: diesen.
+"null Reißverschluss findest du besser? (Which, m)",Welchen,finden,accusative question word,Which zip do you like better?,finden takes the accusative: Welchen Reißverschluss.
+"Ich finde null Reißverschluss hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this zip comfortable.,Accusative m: diesen.
+"null Blazer findest du besser? (Which, m)",Welchen,finden,accusative question word,Which blazer do you like better?,finden takes the accusative: Welchen Blazer.
+"Ich finde null Blazer hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this blazer comfortable.,Accusative m: diesen.
+"null Pyjama findest du besser? (Which, m)",Welchen,finden,accusative question word,Which pyjama do you like better?,finden takes the accusative: Welchen Pyjama.
+"Ich finde null Pyjama hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this pyjama comfortable.,Accusative m: diesen.
+"null Bademantel findest du besser? (Which, m)",Welchen,finden,accusative question word,Which dressing gown do you like better?,finden takes the accusative: Welchen Bademantel.
+"Ich finde null Bademantel hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this dressing gown comfortable.,Accusative m: diesen.
+"null Regenschirm findest du besser? (Which, m)",Welchen,finden,accusative question word,Which umbrella do you like better?,finden takes the accusative: Welchen Regenschirm.
+"Ich finde null Regenschirm hier bequem. (this, m)",diesen,finden,accusative demonstrative,I find this umbrella comfortable.,Accusative m: diesen.
+"null Jacke findest du besser? (Which, f)",Welche,finden,accusative question word,Which jacket do you like better?,finden takes the accusative: Welche Jacke.
+"Ich finde null Jacke hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this jacket comfortable.,Accusative f: diese.
+"null Bluse findest du besser? (Which, f)",Welche,finden,accusative question word,Which blouse do you like better?,finden takes the accusative: Welche Bluse.
+"Ich finde null Bluse hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this blouse comfortable.,Accusative f: diese.
+"null Hose findest du besser? (Which, f)",Welche,finden,accusative question word,Which pair of trousers do you like better?,finden takes the accusative: Welche Hose.
+"Ich finde null Hose hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this pair of trousers comfortable.,Accusative f: diese.
+"null Mütze findest du besser? (Which, f)",Welche,finden,accusative question word,Which cap do you like better?,finden takes the accusative: Welche Mütze.
+"Ich finde null Mütze hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this cap comfortable.,Accusative f: diese.
+"null Tasche findest du besser? (Which, f)",Welche,finden,accusative question word,Which bag do you like better?,finden takes the accusative: Welche Tasche.
+"Ich finde null Tasche hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this bag comfortable.,Accusative f: diese.
+"null Krawatte findest du besser? (Which, f)",Welche,finden,accusative question word,Which tie do you like better?,finden takes the accusative: Welche Krawatte.
+"Ich finde null Krawatte hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this tie comfortable.,Accusative f: diese.
+"null Socke findest du besser? (Which, f)",Welche,finden,accusative question word,Which sock do you like better?,finden takes the accusative: Welche Socke.
+"Ich finde null Socke hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this sock comfortable.,Accusative f: diese.
+"null Jeans findest du besser? (Which, f)",Welche,finden,accusative question word,Which pair of jeans do you like better?,finden takes the accusative: Welche Jeans.
+"Ich finde null Jeans hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this pair of jeans comfortable.,Accusative f: diese.
+"null Weste findest du besser? (Which, f)",Welche,finden,accusative question word,Which waistcoat do you like better?,finden takes the accusative: Welche Weste.
+"Ich finde null Weste hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this waistcoat comfortable.,Accusative f: diese.
+"null Strumpfhose findest du besser? (Which, f)",Welche,finden,accusative question word,Which tights do you like better?,finden takes the accusative: Welche Strumpfhose.
+"Ich finde null Strumpfhose hier bequem. (this, f)",diese,finden,accusative demonstrative,I find this tights comfortable.,Accusative f: diese.

@@ -24,3 +24,53 @@ Das finde ich null. (slow),langsam,finden,adjective after finden,I find that slo
 Das finde ich null. (safe),sicher,finden,adjective after finden,I find that safe.,sicher
 Das finde ich null. (empty),leer,finden,adjective after finden,I find that empty.,leer
 Wir brauchen den null. (browser),Browser,brauchen,the gap is the noun,We need the browser.,den Browser
+"null der Akku leer ist, lade ich das Handy nicht.",Weil,sein,weil sends the verb to the end,"Because the battery is empty, lade ich das Handy nicht.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null der Akku leer ist.",obwohl,sein,obwohl sends the verb to the end,I stay calm although the battery is empty.,obwohl works like weil: the verb goes to the end.
+"null das Netz langsam ist, warte ich.",Weil,sein,weil sends the verb to the end,"Because the network is slow, warte ich.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null das Netz langsam ist.",obwohl,sein,obwohl sends the verb to the end,I stay calm although the network is slow.,obwohl works like weil: the verb goes to the end.
+"null ich kein Passwort habe, komme ich nicht hinein.",Weil,sein,weil sends the verb to the end,"Because I have no password, komme ich nicht hinein.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null ich kein Passwort habe.",obwohl,sein,obwohl sends the verb to the end,I stay calm although I have no password.,obwohl works like weil: the verb goes to the end.
+"null die Datei zu groß ist, schicke ich einen Link.",Weil,sein,weil sends the verb to the end,"Because the file is too big, schicke ich einen Link.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null die Datei zu groß ist.",obwohl,sein,obwohl sends the verb to the end,I stay calm although the file is too big.,obwohl works like weil: the verb goes to the end.
+"null ich offline bin, lese ich ein Buch.",Weil,sein,weil sends the verb to the end,"Because I am offline, lese ich ein Buch.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null ich offline bin.",obwohl,sein,obwohl sends the verb to the end,I stay calm although I am offline.,obwohl works like weil: the verb goes to the end.
+"null der Bildschirm dunkel bleibt, prüfe ich das Kabel.",Weil,sein,weil sends the verb to the end,"Because the screen stays dark, prüfe ich das Kabel.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null der Bildschirm dunkel bleibt.",obwohl,sein,obwohl sends the verb to the end,I stay calm although the screen stays dark.,obwohl works like weil: the verb goes to the end.
+"null ich den Link nicht finde, frage ich eine Kollegin.",Weil,sein,weil sends the verb to the end,"Because I cannot find the link, frage ich eine Kollegin.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null ich den Link nicht finde.",obwohl,sein,obwohl sends the verb to the end,I stay calm although I cannot find the link.,obwohl works like weil: the verb goes to the end.
+"null das Update lange dauert, trinke ich einen Kaffee.",Weil,sein,weil sends the verb to the end,"Because the update takes long, trinke ich einen Kaffee.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null das Update lange dauert.",obwohl,sein,obwohl sends the verb to the end,I stay calm although the update takes long.,obwohl works like weil: the verb goes to the end.
+"null ich Spam bekomme, lösche ich die Mail.",Weil,sein,weil sends the verb to the end,"Because I get spam, lösche ich die Mail.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null ich Spam bekomme.",obwohl,sein,obwohl sends the verb to the end,I stay calm although I get spam.,obwohl works like weil: the verb goes to the end.
+"null kein WLAN da ist, gehe ich in ein Café.",Weil,sein,weil sends the verb to the end,"Because there is no wifi, gehe ich in ein Café.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null kein WLAN da ist.",obwohl,sein,obwohl sends the verb to the end,I stay calm although there is no wifi.,obwohl works like weil: the verb goes to the end.
+"null der Router aus ist, starte ich ihn neu.",Weil,sein,weil sends the verb to the end,"Because the router is off, starte ich ihn neu.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null der Router aus ist.",obwohl,sein,obwohl sends the verb to the end,I stay calm although the router is off.,obwohl works like weil: the verb goes to the end.
+"null ich die App nicht kenne, lese ich die Hilfe.",Weil,sein,weil sends the verb to the end,"Because I do not know the app, lese ich die Hilfe.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null ich die App nicht kenne.",obwohl,sein,obwohl sends the verb to the end,I stay calm although I do not know the app.,obwohl works like weil: the verb goes to the end.
+"null das Video nicht startet, probiere ich einen anderen Browser.",Weil,sein,weil sends the verb to the end,"Because the video does not start, probiere ich einen anderen Browser.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null das Video nicht startet.",obwohl,sein,obwohl sends the verb to the end,I stay calm although the video does not start.,obwohl works like weil: the verb goes to the end.
+"null ich den Anhang nicht öffnen kann, bitte ich um eine PDF.",Weil,sein,weil sends the verb to the end,"Because I cannot open the attachment, bitte ich um eine PDF.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null ich den Anhang nicht öffnen kann.",obwohl,sein,obwohl sends the verb to the end,I stay calm although I cannot open the attachment.,obwohl works like weil: the verb goes to the end.
+"null die Cloud voll ist, lösche ich alte Fotos.",Weil,sein,weil sends the verb to the end,"Because the cloud is full, lösche ich alte Fotos.",In a weil-clause the verb is at the end.
+"Ich bleibe ruhig, null die Cloud voll ist.",obwohl,sein,obwohl sends the verb to the end,I stay calm although the cloud is full.,obwohl works like weil: the verb goes to the end.
+"Ich speichere die Datei, null ich sie später brauche.",weil,sein,verb at the end,I save the file because I need it later.,weil and obwohl send the verb to the end.
+"null das Handy heiß wird, lege ich es weg.",Weil,sein,verb at the end,"Because the phone gets hot, I put it down.",weil and obwohl send the verb to the end.
+"Sie schreibt eine Mail, null sie anruft.",obwohl,sein,verb at the end,She writes an email although she calls.,weil and obwohl send the verb to the end.
+"null der Chat laut ist, antworte ich kurz.",Obwohl,sein,verb at the end,"Although the chat is loud, I reply briefly.",weil and obwohl send the verb to the end.
+"Wir machen eine Pause, null wir schon müde sind.",weil,sein,verb at the end,We take a break because we are already tired.,weil and obwohl send the verb to the end.
+"Ich lösche die App, null sie zu viel Akku braucht.",weil,sein,verb at the end,I delete the app because it uses too much battery.,weil and obwohl send the verb to the end.
+"null ich den Code nicht verstehe, frage ich nach.",Weil,sein,verb at the end,"Because I do not understand the code, I ask.",weil and obwohl send the verb to the end.
+"Sie bleibt online, null sie schlafen sollte.",obwohl,sein,verb at the end,She stays online although she should sleep.,weil and obwohl send the verb to the end.
+"null das Video lang ist, schaue ich es zu Ende.",Obwohl,sein,verb at the end,"Although the video is long, I watch it to the end.",weil and obwohl send the verb to the end.
+"Ich mache ein Backup, null ich die Fotos brauche.",weil,sein,verb at the end,I make a backup because I need the photos.,weil and obwohl send the verb to the end.
+"null kein Empfang da ist, schreibe ich auf Papier.",Weil,sein,verb at the end,"Because there is no signal, I write on paper.",weil and obwohl send the verb to the end.
+"Er öffnet den Link nicht, null er neugierig ist.",obwohl,sein,verb at the end,He does not open the link although he is curious.,weil and obwohl send the verb to the end.
+"null die Mail wichtig ist, antworte ich sofort.",Weil,sein,verb at the end,"Because the email is important, I reply at once.",weil and obwohl send the verb to the end.
+"Wir teilen das Dokument, null es noch Fehler hat.",obwohl,sein,verb at the end,We share the document although it still has mistakes.,weil and obwohl send the verb to the end.
+"Ich stelle den Ton leiser, null die anderen schlafen.",weil,sein,verb at the end,I turn the sound down because the others are asleep.,weil and obwohl send the verb to the end.
+"null der Stick voll ist, lösche ich alte Dateien.",Weil,sein,verb at the end,"Because the stick is full, I delete old files.",weil and obwohl send the verb to the end.
+"Sie druckt die Seite, null sie sie auch speichert.",obwohl,sein,verb at the end,She prints the page although she also saves it.,weil and obwohl send the verb to the end.
+"null ich das Passwort vergessen habe, setze ich es neu.",Weil,sein,verb at the end,"Because I forgot the password, I reset it.",weil and obwohl send the verb to the end.
+"Ich warte, null der Balken noch läuft.",weil,sein,verb at the end,I wait because the bar is still moving.,weil and obwohl send the verb to the end.
+"null das Bild unscharf ist, lade ich es hoch.",Obwohl,sein,verb at the end,"Although the picture is blurry, I upload it.",weil and obwohl send the verb to the end.

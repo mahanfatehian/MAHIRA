@@ -22,3 +22,53 @@ adjective,gefährlich,-,-,"Not a noun, so no article.",-,dangerous,Das finde ich
 adjective,praktisch,-,-,"Not a noun, so no article.",-,practical,Das finde ich praktisch.,I find that practical.,Heute ist es praktisch.,Today it is practical.
 noun,Kreisverkehr,der,m,Masculine noun.,Kreisverkehre,roundabout,Der Kreisverkehr ist heute wichtig.,The roundabout is important today.,Wir sprechen über den Kreisverkehr.,We are talking about the roundabout.
 noun,Zebrastreifen,der,m,Masculine noun.,Zebrastreifen,zebra crossing,Der Zebrastreifen ist heute wichtig.,The zebra crossing is important today.,Wir sprechen über den Zebrastreifen.,We are talking about the zebra crossing.
+noun,Bus,der,m,Masculine noun.,Busse,bus,Der Bus ist heute wichtig.,The bus is important today.,Wir nehmen den Bus.,We take the bus.
+noun,Zug,der,m,Masculine noun.,Züge,train,Der Zug ist heute wichtig.,The train is important today.,Wir nehmen den Zug.,We take the train.
+noun,Bahnsteig,der,m,Masculine noun.,Bahnsteige,platform,Der Bahnsteig ist heute wichtig.,The platform is important today.,Wir suchen den Bahnsteig.,We look for the platform.
+noun,Gleis,das,n,Neuter noun.,Gleise,track,Das Gleis ist heute wichtig.,The track is important today.,Wir suchen das Gleis.,We look for the track.
+noun,Fahrkarte,die,f,Feminine noun.,Fahrkarten,ticket,Die Fahrkarte ist heute wichtig.,The ticket is important today.,Wir brauchen die Fahrkarte.,We need the ticket.
+noun,Einzelfahrschein,der,m,Masculine noun.,Einzelfahrscheine,single ticket,Der Einzelfahrschein ist heute wichtig.,The single ticket is important today.,Wir brauchen den Einzelfahrschein.,We need the single ticket.
+noun,Tageskarte,die,f,Feminine noun.,Tageskarten,day ticket,Die Tageskarte ist heute wichtig.,The day ticket is important today.,Wir brauchen die Tageskarte.,We need the day ticket.
+noun,Entwerter,der,m,Masculine noun.,Entwerter,ticket validator,Der Entwerter ist heute wichtig.,The ticket validator is important today.,Wir suchen den Entwerter.,We look for the ticket validator.
+noun,Fahrplan,der,m,Masculine noun.,Fahrpläne,timetable,Der Fahrplan ist heute wichtig.,The timetable is important today.,Wir lesen den Fahrplan.,We read the timetable.
+noun,Verspätung,die,f,Feminine noun.,Verspätungen,delay,Die Verspätung ist heute wichtig.,The delay is important today.,Wir hören die Verspätung.,We hear the delay.
+noun,Anschluss,der,m,Masculine noun.,Anschlüsse,connection,Der Anschluss ist heute wichtig.,The connection is important today.,Wir suchen den Anschluss.,We look for the connection.
+noun,Endstation,die,f,Feminine noun.,Endstationen,terminus,Die Endstation ist heute wichtig.,The terminus is important today.,Wir suchen die Endstation.,We look for the terminus.
+noun,Linie,die,f,Feminine noun.,Linien,line,Die Linie ist heute wichtig.,The line is important today.,Wir nehmen die Linie.,We take the line.
+noun,Fahrer,der,m,Masculine noun.,Fahrer,driver,Der Fahrer ist heute wichtig.,The driver is important today.,Wir suchen den Fahrer.,We look for the driver.
+noun,Kontrolleur,der,m,Masculine noun.,Kontrolleure,ticket inspector,Der Kontrolleur ist heute wichtig.,The ticket inspector is important today.,Wir sehen den Kontrolleur.,We see the ticket inspector.
+noun,Helm,der,m,Masculine noun.,Helme,helmet,Der Helm ist heute wichtig.,The helmet is important today.,Wir brauchen den Helm.,We need the helmet.
+noun,Fahrradweg,der,m,Masculine noun.,Fahrradwege,cycle path,Der Fahrradweg ist heute wichtig.,The cycle path is important today.,Wir nehmen den Fahrradweg.,We take the cycle path.
+noun,Bürgersteig,der,m,Masculine noun.,Bürgersteige,pavement,Der Bürgersteig ist heute wichtig.,The pavement is important today.,Wir nehmen den Bürgersteig.,We take the pavement.
+noun,Kreuzung,die,f,Feminine noun.,Kreuzungen,junction,Die Kreuzung ist heute wichtig.,The junction is important today.,Wir sehen die Kreuzung.,We see the junction.
+noun,Vorfahrt,die,f,Feminine noun.,-,right of way,Die Vorfahrt ist heute wichtig.,The right of way is important today.,Wir brauchen die Vorfahrt.,We need the right of way.
+noun,Blinker,der,m,Masculine noun.,Blinker,indicator,Der Blinker ist heute wichtig.,The indicator is important today.,Wir brauchen den Blinker.,We need the indicator.
+noun,Tankstelle,die,f,Feminine noun.,Tankstellen,petrol station,Die Tankstelle ist heute wichtig.,The petrol station is important today.,Wir suchen die Tankstelle.,We look for the petrol station.
+noun,Benzin,das,n,Neuter noun.,-,petrol,Das Benzin ist heute wichtig.,The petrol is important today.,Wir brauchen das Benzin.,We need the petrol.
+noun,Werkstatt,die,f,Feminine noun.,Werkstätten,garage,Die Werkstatt ist heute wichtig.,The garage is important today.,Wir suchen die Werkstatt.,We look for the garage.
+noun,Reifen,der,m,Masculine noun.,Reifen,tyre,Der Reifen ist heute wichtig.,The tyre is important today.,Wir brauchen den Reifen.,We need the tyre.
+noun,Parkplatz,der,m,Masculine noun.,Parkplätze,parking space,Der Parkplatz ist heute wichtig.,The parking space is important today.,Wir suchen den Parkplatz.,We look for the parking space.
+noun,Parkhaus,das,n,Neuter noun.,Parkhäuser,multi-storey car park,Das Parkhaus ist heute wichtig.,The multi-storey car park is important today.,Wir suchen das Parkhaus.,We look for the multi-storey car park.
+noun,Parkschein,der,m,Masculine noun.,Parkscheine,parking ticket,Der Parkschein ist heute wichtig.,The parking ticket is important today.,Wir brauchen den Parkschein.,We need the parking ticket.
+noun,Umweltplakette,die,f,Feminine noun.,Umweltplaketten,emissions sticker,Die Umweltplakette ist heute wichtig.,The emissions sticker is important today.,Wir brauchen die Umweltplakette.,We need the emissions sticker.
+noun,Baustelle,die,f,Feminine noun.,Baustellen,roadworks,Die Baustelle ist heute wichtig.,The roadworks is important today.,Wir sehen die Baustelle.,We see the roadworks.
+noun,Umleitung,die,f,Feminine noun.,Umleitungen,diversion,Die Umleitung ist heute wichtig.,The diversion is important today.,Wir nehmen die Umleitung.,We take the diversion.
+noun,Anschnallgurt,der,m,Masculine noun.,Anschnallgurte,seat belt,Der Anschnallgurt ist heute wichtig.,The seat belt is important today.,Wir brauchen den Anschnallgurt.,We need the seat belt.
+noun,Fußgängerzone,die,f,Feminine noun.,Fußgängerzonen,pedestrian zone,Die Fußgängerzone ist heute wichtig.,The pedestrian zone is important today.,Wir suchen die Fußgängerzone.,We look for the pedestrian zone.
+noun,Taxistand,der,m,Masculine noun.,Taxistände,taxi rank,Der Taxistand ist heute wichtig.,The taxi rank is important today.,Wir suchen den Taxistand.,We look for the taxi rank.
+noun,Roller,der,m,Masculine noun.,Roller,scooter,Der Roller ist heute wichtig.,The scooter is important today.,Wir nehmen den Roller.,We take the scooter.
+noun,Navigationsgerät,das,n,Neuter noun.,Navigationsgeräte,satnav,Das Navigationsgerät ist heute wichtig.,The satnav is important today.,Wir brauchen das Navigationsgerät.,We need the satnav.
+adjective,pünktlich,-,-,Adjective.,-,on time,Das finde ich pünktlich.,I find that on time.,Heute ist es pünktlich.,Today it is on time.
+adjective,verspätet,-,-,Adjective.,-,delayed,Das finde ich verspätet.,I find that delayed.,Heute ist es verspätet.,Today it is delayed.
+adjective,bequem,-,-,Adjective.,-,comfortable,Das finde ich bequem.,I find that comfortable.,Heute ist es bequem.,Today it is comfortable.
+adjective,günstig,-,-,Adjective.,-,good value,Das finde ich günstig.,I find that good value.,Heute ist es günstig.,Today it is good value.
+adjective,direkt,-,-,Adjective.,-,direct,Das finde ich direkt.,I find that direct.,Heute ist es direkt.,Today it is direct.
+adjective,unsicher,-,-,Adjective.,-,unsafe,Das finde ich unsicher.,I find that unsafe.,Heute ist es unsicher.,Today it is unsafe.
+adjective,schnell,-,-,Adjective.,-,fast,Das finde ich schnell.,I find that fast.,Heute ist es schnell.,Today it is fast.
+adjective,langsam,-,-,Adjective.,-,slow,Das finde ich langsam.,I find that slow.,Heute ist es langsam.,Today it is slow.
+verb,umsteigen,-,-,Infinitive after a modal.,-,to change,Ich möchte umsteigen.,I would like to change.,Kannst du bitte umsteigen?,"Can you change, please?"
+verb,einsteigen,-,-,Infinitive after a modal.,-,to get on,Ich möchte einsteigen.,I would like to get on.,Kannst du bitte einsteigen?,"Can you get on, please?"
+verb,aussteigen,-,-,Infinitive after a modal.,-,to get off,Ich möchte aussteigen.,I would like to get off.,Kannst du bitte aussteigen?,"Can you get off, please?"
+verb,anhalten,-,-,Infinitive after a modal.,-,to stop,Ich möchte anhalten.,I would like to stop.,Kannst du bitte anhalten?,"Can you stop, please?"
+verb,parken,-,-,Infinitive after a modal.,-,to park,Ich möchte parken.,I would like to park.,Kannst du bitte parken?,"Can you park, please?"
+verb,abbiegen,-,-,Infinitive after a modal.,-,to turn off,Ich möchte abbiegen.,I would like to turn off.,Kannst du bitte abbiegen?,"Can you turn off, please?"

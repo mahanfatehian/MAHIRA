@@ -22,3 +22,53 @@ adjective,spät,-,-,"Not a noun, so no article.",-,late,Das finde ich spät.,I f
 adjective,ruhig,-,-,"Not a noun, so no article.",-,quiet,Das finde ich ruhig.,I find that quiet.,Heute ist es ruhig.,Today it is quiet.
 noun,Kantine,die,f,Feminine noun.,Kantinen,canteen,Die Kantine ist heute wichtig.,The canteen is important today.,Wir sprechen über die Kantine.,We are talking about the canteen.
 noun,Überstunde,die,f,Feminine noun.,Überstunden,overtime,Die Überstunde ist heute wichtig.,The overtime is important today.,Wir sprechen über die Überstunde.,We are talking about the overtime.
+noun,WG,die,f,Feminine noun.,WGs,shared flat,Die WG ist heute wichtig.,The shared flat is important today.,Wir suchen die WG.,We look for the shared flat.
+noun,Mitbewohner,der,m,Masculine noun.,Mitbewohner,flatmate,Der Mitbewohner ist heute wichtig.,The flatmate is important today.,Wir suchen den Mitbewohner.,We look for the flatmate.
+noun,Miete,die,f,Feminine noun.,Mieten,rent,Die Miete ist heute wichtig.,The rent is important today.,Wir brauchen die Miete.,We need the rent.
+noun,Kaution,die,f,Feminine noun.,Kautionen,deposit,Die Kaution ist heute wichtig.,The deposit is important today.,Wir brauchen die Kaution.,We need the deposit.
+noun,Nebenkosten,die,f,Feminine noun.,-,service charges,Die Nebenkosten ist heute wichtig.,The service charges is important today.,Wir brauchen die Nebenkosten.,We need the service charges.
+noun,Hausordnung,die,f,Feminine noun.,Hausordnungen,house rules,Die Hausordnung ist heute wichtig.,The house rules is important today.,Wir lesen die Hausordnung.,We read the house rules.
+noun,Sprachkurs,der,m,Masculine noun.,Sprachkurse,language course,Der Sprachkurs ist heute wichtig.,The language course is important today.,Wir suchen den Sprachkurs.,We look for the language course.
+noun,Anmeldung,die,f,Feminine noun.,Anmeldungen,registration,Die Anmeldung ist heute wichtig.,The registration is important today.,Wir brauchen die Anmeldung.,We need the registration.
+noun,Formular,das,n,Neuter noun.,Formulare,form,Das Formular ist heute wichtig.,The form is important today.,Wir brauchen das Formular.,We need the form.
+noun,Visum,das,n,Neuter noun.,Visa,visa,Das Visum ist heute wichtig.,The visa is important today.,Wir brauchen das Visum.,We need the visa.
+noun,Heimweh,das,n,Neuter noun.,-,homesickness,Das Heimweh ist heute wichtig.,The homesickness is important today.,Wir brauchen das Heimweh.,We need the homesickness.
+noun,Zeitverschiebung,die,f,Feminine noun.,Zeitverschiebungen,time difference,Die Zeitverschiebung ist heute wichtig.,The time difference is important today.,Wir brauchen die Zeitverschiebung.,We need the time difference.
+noun,Girokarte,die,f,Feminine noun.,Girokarten,debit card,Die Girokarte ist heute wichtig.,The debit card is important today.,Wir brauchen die Girokarte.,We need the debit card.
+noun,Budget,das,n,Neuter noun.,Budgets,budget,Das Budget ist heute wichtig.,The budget is important today.,Wir brauchen das Budget.,We need the budget.
+noun,Unterkunft,die,f,Feminine noun.,Unterkünfte,accommodation,Die Unterkunft ist heute wichtig.,The accommodation is important today.,Wir suchen die Unterkunft.,We look for the accommodation.
+noun,Gastfamilie,die,f,Feminine noun.,Gastfamilien,host family,Die Gastfamilie ist heute wichtig.,The host family is important today.,Wir suchen die Gastfamilie.,We look for the host family.
+noun,Nachbar,der,m,Masculine noun.,Nachbarn,neighbour,Der Nachbar ist heute wichtig.,The neighbour is important today.,Wir suchen den Nachbar.,We look for the neighbour.
+noun,Heizung,die,f,Feminine noun.,Heizungen,heating,Die Heizung ist heute wichtig.,The heating is important today.,Wir brauchen die Heizung.,We need the heating.
+noun,Behörde,die,f,Feminine noun.,Behörden,authority,Die Behörde ist heute wichtig.,The authority is important today.,Wir suchen die Behörde.,We look for the authority.
+noun,Wartenummer,die,f,Feminine noun.,Wartenummern,queue number,Die Wartenummer ist heute wichtig.,The queue number is important today.,Wir brauchen die Wartenummer.,We need the queue number.
+noun,Botschaft,die,f,Feminine noun.,Botschaften,embassy,Die Botschaft ist heute wichtig.,The embassy is important today.,Wir suchen die Botschaft.,We look for the embassy.
+noun,Aufenthaltstitel,der,m,Masculine noun.,Aufenthaltstitel,residence permit,Der Aufenthaltstitel ist heute wichtig.,The residence permit is important today.,Wir brauchen den Aufenthaltstitel.,We need the residence permit.
+noun,Hausarzt,der,m,Masculine noun.,Hausärzte,family doctor,Der Hausarzt ist heute wichtig.,The family doctor is important today.,Wir suchen den Hausarzt.,We look for the family doctor.
+noun,Apotheke,die,f,Feminine noun.,Apotheken,pharmacy,Die Apotheke ist heute wichtig.,The pharmacy is important today.,Wir suchen die Apotheke.,We look for the pharmacy.
+noun,Videoanruf,der,m,Masculine noun.,Videoanrufe,video call,Der Videoanruf ist heute wichtig.,The video call is important today.,Wir brauchen den Videoanruf.,We need the video call.
+noun,Paket,das,n,Neuter noun.,Pakete,parcel,Das Paket ist heute wichtig.,The parcel is important today.,Wir suchen das Paket.,We look for the parcel.
+noun,Bankkonto,das,n,Neuter noun.,Bankkonten,bank account,Das Bankkonto ist heute wichtig.,The bank account is important today.,Wir brauchen das Bankkonto.,We need the bank account.
+noun,Rechnung,die,f,Feminine noun.,Rechnungen,bill,Die Rechnung ist heute wichtig.,The bill is important today.,Wir lesen die Rechnung.,We read the bill.
+noun,Arbeitsweg,der,m,Masculine noun.,Arbeitswege,commute,Der Arbeitsweg ist heute wichtig.,The commute is important today.,Wir nehmen den Arbeitsweg.,We take the commute.
+noun,Wochenende,das,n,Neuter noun.,Wochenenden,weekend,Das Wochenende ist heute wichtig.,The weekend is important today.,Wir brauchen das Wochenende.,We need the weekend.
+noun,Hausschlüssel,der,m,Masculine noun.,Hausschlüssel,house key,Der Hausschlüssel ist heute wichtig.,The house key is important today.,Wir suchen den Hausschlüssel.,We look for the house key.
+noun,Briefkasten,der,m,Masculine noun.,Briefkästen,letter box,Der Briefkasten ist heute wichtig.,The letter box is important today.,Wir suchen den Briefkasten.,We look for the letter box.
+noun,Meldebescheinigung,die,f,Feminine noun.,Meldebescheinigungen,registration certificate,Die Meldebescheinigung ist heute wichtig.,The registration certificate is important today.,Wir brauchen die Meldebescheinigung.,We need the registration certificate.
+noun,Nebenjob,der,m,Masculine noun.,Nebenjobs,side job,Der Nebenjob ist heute wichtig.,The side job is important today.,Wir suchen den Nebenjob.,We look for the side job.
+noun,Sprachpartner,der,m,Masculine noun.,Sprachpartner,language partner,Der Sprachpartner ist heute wichtig.,The language partner is important today.,Wir suchen den Sprachpartner.,We look for the language partner.
+noun,Mittagessen,das,n,Neuter noun.,-,lunch,Das Mittagessen ist heute wichtig.,The lunch is important today.,Wir brauchen das Mittagessen.,We need the lunch.
+noun,Abendbrot,das,n,Neuter noun.,-,evening meal,Das Abendbrot ist heute wichtig.,The evening meal is important today.,Wir brauchen das Abendbrot.,We need the evening meal.
+noun,Pausenraum,der,m,Masculine noun.,Pausenräume,break room,Der Pausenraum ist heute wichtig.,The break room is important today.,Wir suchen den Pausenraum.,We look for the break room.
+adjective,ungewohnt,-,-,Adjective.,-,unfamiliar,Das finde ich ungewohnt.,I find that unfamiliar.,Heute ist es ungewohnt.,Today it is unfamiliar.
+adjective,vertraut,-,-,Adjective.,-,familiar,Das finde ich vertraut.,I find that familiar.,Heute ist es vertraut.,Today it is familiar.
+adjective,stressig,-,-,Adjective.,-,stressful,Das finde ich stressig.,I find that stressful.,Heute ist es stressig.,Today it is stressful.
+adjective,einsam,-,-,Adjective.,-,lonely,Das finde ich einsam.,I find that lonely.,Heute ist es einsam.,Today it is lonely.
+adjective,neugierig,-,-,Adjective.,-,curious,Das finde ich neugierig.,I find that curious.,Heute ist es neugierig.,Today it is curious.
+adjective,hilfsbereit,-,-,Adjective.,-,helpful,Das finde ich hilfsbereit.,I find that helpful.,Heute ist es hilfsbereit.,Today it is helpful.
+adjective,ordentlich,-,-,Adjective.,-,tidy,Das finde ich ordentlich.,I find that tidy.,Heute ist es ordentlich.,Today it is tidy.
+verb,anmelden,-,-,Infinitive after a modal.,-,to register,Ich möchte anmelden.,I would like to register.,Kannst du bitte anmelden?,"Can you register, please?"
+verb,umziehen,-,-,Infinitive after a modal.,-,to move house,Ich möchte umziehen.,I would like to move house.,Kannst du bitte umziehen?,"Can you move house, please?"
+verb,vermissen,-,-,Infinitive after a modal.,-,to miss,Ich möchte vermissen.,I would like to miss.,Kannst du bitte vermissen?,"Can you miss, please?"
+verb,aufräumen,-,-,Infinitive after a modal.,-,to tidy up,Ich möchte aufräumen.,I would like to tidy up.,Kannst du bitte aufräumen?,"Can you tidy up, please?"
+verb,abwaschen,-,-,Infinitive after a modal.,-,to wash up,Ich möchte abwaschen.,I would like to wash up.,Kannst du bitte abwaschen?,"Can you wash up, please?"

@@ -49,3 +49,53 @@ test_text,answer,test_verb,tip,meaning,grammar_tip
 "Der Hund sitzt null dem Tisch. (under)","unter","unter","Local preposition for 'under'","The dog sits under the table.","Preposition: unter."
 "Das Hotel ist null den Banken. (between, plural)","zwischen","zwischen","Local preposition 'between' with plural Dativ","The hotel is between the banks.","Wo? + Dativ Plural: die Banken -> den Banken."
 "Wir fahren null Flughafen. (zu + dem)","zum","zu","Contraction of zu + dem","We drive to the airport.","zu + dem = zum."
+Wo ist das Café? Es ist neben null Bank. (die),der,sein,Wo? plus dative,Where is the café? It is neben the bank.,Location with neben takes the dative: die becomes der.
+Wo steht das Auto? Es steht neben null Bank. (die),der,stehen,Wo? plus dative,Where is the car? It is neben the bank.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist hinter null Post. (die),der,sein,Wo? plus dative,Where is the café? It is hinter the post office.,Location with hinter takes the dative: die becomes der.
+Wo steht das Auto? Es steht hinter null Post. (die),der,stehen,Wo? plus dative,Where is the car? It is hinter the post office.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist vor null Schule. (die),der,sein,Wo? plus dative,Where is the café? It is vor the school.,Location with vor takes the dative: die becomes der.
+Wo steht das Auto? Es steht vor null Schule. (die),der,stehen,Wo? plus dative,Where is the car? It is vor the school.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist an null Apotheke. (die),der,sein,Wo? plus dative,Where is the café? It is an the pharmacy.,Location with an takes the dative: die becomes der.
+Wo steht das Auto? Es steht an null Apotheke. (die),der,stehen,Wo? plus dative,Where is the car? It is an the pharmacy.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist zwischen null Kirche. (die),der,sein,Wo? plus dative,Where is the café? It is zwischen the church.,Location with zwischen takes the dative: die becomes der.
+Wo steht das Auto? Es steht zwischen null Kirche. (die),der,stehen,Wo? plus dative,Where is the car? It is zwischen the church.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist über null Brücke. (die),der,sein,Wo? plus dative,Where is the café? It is über the bridge.,Location with über takes the dative: die becomes der.
+Wo steht das Auto? Es steht über null Brücke. (die),der,stehen,Wo? plus dative,Where is the car? It is über the bridge.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist unter null Ampel. (die),der,sein,Wo? plus dative,Where is the café? It is unter the traffic light.,Location with unter takes the dative: die becomes der.
+Wo steht das Auto? Es steht unter null Ampel. (die),der,stehen,Wo? plus dative,Where is the car? It is unter the traffic light.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist neben null Haltestelle. (die),der,sein,Wo? plus dative,Where is the café? It is neben the stop.,Location with neben takes the dative: die becomes der.
+Wo steht das Auto? Es steht neben null Haltestelle. (die),der,stehen,Wo? plus dative,Where is the car? It is neben the stop.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist hinter null Bäckerei. (die),der,sein,Wo? plus dative,Where is the café? It is hinter the bakery.,Location with hinter takes the dative: die becomes der.
+Wo steht das Auto? Es steht hinter null Bäckerei. (die),der,stehen,Wo? plus dative,Where is the car? It is hinter the bakery.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist vor null Bibliothek. (die),der,sein,Wo? plus dative,Where is the café? It is vor the library.,Location with vor takes the dative: die becomes der.
+Wo steht das Auto? Es steht vor null Bibliothek. (die),der,stehen,Wo? plus dative,Where is the car? It is vor the library.,"stehen plus place: dative, die -> der."
+Wo ist das Café? Es ist an null Bahnhof. (der),dem,sein,Wo? plus dative,Where is the café? It is an the station.,Location with an takes the dative: der becomes dem.
+Wo steht das Auto? Es steht an null Bahnhof. (der),dem,stehen,Wo? plus dative,Where is the car? It is an the station.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist zwischen null Park. (der),dem,sein,Wo? plus dative,Where is the café? It is zwischen the park.,Location with zwischen takes the dative: der becomes dem.
+Wo steht das Auto? Es steht zwischen null Park. (der),dem,stehen,Wo? plus dative,Where is the car? It is zwischen the park.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist über null Markt. (der),dem,sein,Wo? plus dative,Where is the café? It is über the market.,Location with über takes the dative: der becomes dem.
+Wo steht das Auto? Es steht über null Markt. (der),dem,stehen,Wo? plus dative,Where is the car? It is über the market.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist unter null Fluss. (der),dem,sein,Wo? plus dative,Where is the café? It is unter the river.,Location with unter takes the dative: der becomes dem.
+Wo steht das Auto? Es steht unter null Fluss. (der),dem,stehen,Wo? plus dative,Where is the car? It is unter the river.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist neben null Supermarkt. (der),dem,sein,Wo? plus dative,Where is the café? It is neben the supermarket.,Location with neben takes the dative: der becomes dem.
+Wo steht das Auto? Es steht neben null Supermarkt. (der),dem,stehen,Wo? plus dative,Where is the car? It is neben the supermarket.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist hinter null Kindergarten. (der),dem,sein,Wo? plus dative,Where is the café? It is hinter the nursery.,Location with hinter takes the dative: der becomes dem.
+Wo steht das Auto? Es steht hinter null Kindergarten. (der),dem,stehen,Wo? plus dative,Where is the car? It is hinter the nursery.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist vor null Dom. (der),dem,sein,Wo? plus dative,Where is the café? It is vor the cathedral.,Location with vor takes the dative: der becomes dem.
+Wo steht das Auto? Es steht vor null Dom. (der),dem,stehen,Wo? plus dative,Where is the car? It is vor the cathedral.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist an null Spielplatz. (der),dem,sein,Wo? plus dative,Where is the café? It is an the playground.,Location with an takes the dative: der becomes dem.
+Wo steht das Auto? Es steht an null Spielplatz. (der),dem,stehen,Wo? plus dative,Where is the car? It is an the playground.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist zwischen null Brunnen. (der),dem,sein,Wo? plus dative,Where is the café? It is zwischen the fountain.,Location with zwischen takes the dative: der becomes dem.
+Wo steht das Auto? Es steht zwischen null Brunnen. (der),dem,stehen,Wo? plus dative,Where is the car? It is zwischen the fountain.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist über null Hafen. (der),dem,sein,Wo? plus dative,Where is the café? It is über the harbour.,Location with über takes the dative: der becomes dem.
+Wo steht das Auto? Es steht über null Hafen. (der),dem,stehen,Wo? plus dative,Where is the car? It is über the harbour.,"stehen plus place: dative, der -> dem."
+Wo ist das Café? Es ist unter null Haus. (das),dem,sein,Wo? plus dative,Where is the café? It is unter the house.,Location with unter takes the dative: das becomes dem.
+Wo steht das Auto? Es steht unter null Haus. (das),dem,stehen,Wo? plus dative,Where is the car? It is unter the house.,"stehen plus place: dative, das -> dem."
+Wo ist das Café? Es ist neben null Kino. (das),dem,sein,Wo? plus dative,Where is the café? It is neben the cinema.,Location with neben takes the dative: das becomes dem.
+Wo steht das Auto? Es steht neben null Kino. (das),dem,stehen,Wo? plus dative,Where is the car? It is neben the cinema.,"stehen plus place: dative, das -> dem."
+Wo ist das Café? Es ist hinter null Museum. (das),dem,sein,Wo? plus dative,Where is the café? It is hinter the museum.,Location with hinter takes the dative: das becomes dem.
+Wo steht das Auto? Es steht hinter null Museum. (das),dem,stehen,Wo? plus dative,Where is the car? It is hinter the museum.,"stehen plus place: dative, das -> dem."
+Wo ist das Café? Es ist vor null Rathaus. (das),dem,sein,Wo? plus dative,Where is the café? It is vor the town hall.,Location with vor takes the dative: das becomes dem.
+Wo steht das Auto? Es steht vor null Rathaus. (das),dem,stehen,Wo? plus dative,Where is the car? It is vor the town hall.,"stehen plus place: dative, das -> dem."
+Wo ist das Café? Es ist an null Theater. (das),dem,sein,Wo? plus dative,Where is the café? It is an the theatre.,Location with an takes the dative: das becomes dem.
+Wo steht das Auto? Es steht an null Theater. (das),dem,stehen,Wo? plus dative,Where is the car? It is an the theatre.,"stehen plus place: dative, das -> dem."
