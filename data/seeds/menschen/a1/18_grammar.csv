@@ -49,3 +49,53 @@ test_text,answer,test_verb,tip,meaning,grammar_tip
 "Gehen Sie null Apotheke! (to the)","zur","zu","Preposition zu + der","Go to the pharmacy!","zu + der (f) = zur (zur Apotheke)."
 "Ich gehe null Arzt. (to the)","zum","zu","Preposition zu + dem","I go to the doctor.","zu + dem (m) = zum (zum Arzt)."
 "null Sie sich gut aus! (Ruhen - formal)","Ruhen","ausruhen","Formal imperative of 'sich ausruhen'","Rest well!","Imperativ separable reflexive: Ruhen Sie sich ... aus."
+null eine leichte Suppe! (Essen - du),Iss,essen,du-imperative,Eat a light soup.,du-imperative of essen: Iss.
+null heute früh! (Schlafen - du),Schlaf,schlafen,du-imperative,Sleep early today.,du-imperative of schlafen: Schlaf.
+null dich eine Stunde! (Ruhen - du),Ruh,ruhen,du-imperative,Rest for an hour.,du-imperative of ruhen: Ruh.
+null die Tabletten nach dem Essen! (Nehmen - du),Nimm,nehmen,du-imperative,Take the tablets after the meal.,du-imperative of nehmen: Nimm.
+null heute im Bett! (Bleiben - du),Bleib,bleiben,du-imperative,Stay in bed today.,du-imperative of bleiben: Bleib.
+null die Praxis an! (Rufen - du),Ruf,rufen,du-imperative,Call the surgery.,du-imperative of rufen: Ruf.
+null das Fieber noch einmal! (Messen - du),Miss,messen,du-imperative,Take your temperature again.,du-imperative of messen: Miss.
+null dir die Hände! (Waschen - du),Wasch,waschen,du-imperative,Wash your hands.,du-imperative of waschen: Wasch.
+null das Zimmer! (Lüften - du),Lüfte,lüften,du-imperative,Air the room.,du-imperative of lüften: Lüfte.
+null dir ein Glas Wasser! (Holen - du),Hol,holen,du-imperative,Get yourself a glass of water.,du-imperative of holen: Hol.
+null dich hin! (Legen - du),Leg,legen,du-imperative,Lie down.,du-imperative of legen: Leg.
+null dich nicht in die Zugluft! (Setzen - du),Setz,setzen,du-imperative,Do not sit in a draught.,du-imperative of setzen: Setz.
+null langsam durch die Nase! (Atmen - du),Atme,atmen,du-imperative,Breathe slowly through your nose.,du-imperative of atmen: Atme.
+null im Wartezimmer! (Warten - du),Warte,warten,du-imperative,Wait in the waiting room.,du-imperative of warten: Warte.
+null nach dem Rezept! (Fragen - du),Frag,fragen,du-imperative,Ask for the prescription.,du-imperative of fragen: Frag.
+null der Ärztin die Wahrheit! (Sagen - du),Sag,sagen,du-imperative,Tell the doctor the truth.,du-imperative of sagen: Sag.
+null das Fenster für fünf Minuten! (Öffnen - du),Öffne,öffnen,du-imperative,Open the window for five minutes.,du-imperative of öffnen: Öffne.
+"null die Tür, es ist laut! (Schließen - du)",Schließ,schließen,du-imperative,"Close the door, it is loud.",du-imperative of schließen: Schließ.
+null eine Jacke an! (Ziehen - du),Zieh,ziehen,du-imperative,Put a jacket on.,du-imperative of ziehen: Zieh.
+null dich zu! (Decken - du),Deck,decken,du-imperative,Cover yourself up.,du-imperative of decken: Deck.
+null die Stirn! (Kühlen - du),Kühl,kühlen,du-imperative,Cool your forehead.,du-imperative of kühlen: Kühl.
+null dir die Füße! (Wärmen - du),Wärm,wärmen,du-imperative,Warm your feet.,du-imperative of wärmen: Wärm.
+null Lärm heute! (Meiden - du),Meid,meiden,du-imperative,Avoid noise today.,du-imperative of meiden: Meid.
+null in die Armbeuge! (Husten - du),Huste,husten,du-imperative,Cough into your elbow.,du-imperative of husten: Huste.
+null dir die Zähne trotzdem! (Putzen - du),Putz,putzen,du-imperative,Brush your teeth anyway.,du-imperative of putzen: Putz.
+null keinen kalten Saft! (Trinken - du),Trink,trinken,du-imperative,Do not drink cold juice.,du-imperative of trinken: Trink.
+null nichts Schweres! (Essen - du),Iss,essen,du-imperative,Do not eat anything heavy.,du-imperative of essen: Iss.
+null mit dem Fenster auf Kipp! (Schlafen - du),Schlaf,schlafen,du-imperative,Sleep with the window ajar.,du-imperative of schlafen: Schlaf.
+null zwei Tage zu Hause! (Bleiben - du),Bleib,bleiben,du-imperative,Stay home for two days.,du-imperative of bleiben: Bleib.
+null nicht ins Büro! (Gehen - du),Geh,gehen,du-imperative,Do not go to the office.,du-imperative of gehen: Geh.
+null den Hustensaft vor dem Schlafen! (Nehmen - du),Nimm,nehmen,du-imperative,Take the cough syrup before sleep.,du-imperative of nehmen: Nimm.
+"null an, wenn es schlimmer wird! (Rufen - du)",Ruf,rufen,du-imperative,Call if it gets worse.,du-imperative of rufen: Ruf.
+null den Puls! (Messen - du),Miss,messen,du-imperative,Take your pulse.,du-imperative of messen: Miss.
+null eine Decke! (Holen - du),Hol,holen,du-imperative,Fetch a blanket.,du-imperative of holen: Hol.
+null das Bein hoch! (Legen - du),Leg,legen,du-imperative,Raise the leg.,du-imperative of legen: Leg.
+null die Wunde nur mit Wasser! (Waschen - du),Wasch,waschen,du-imperative,Wash the wound only with water.,du-imperative of waschen: Wasch.
+null in der Apotheke nach! (Fragen - du),Frag,fragen,du-imperative,Ask at the pharmacy.,du-imperative of fragen: Frag.
+"null Bescheid, wenn dir schwindlig ist! (Sagen - du)",Sag,sagen,du-imperative,Say something if you feel dizzy.,du-imperative of sagen: Sag.
+null nicht durch den Mund! (Atmen - du),Atme,atmen,du-imperative,Do not breathe through your mouth.,du-imperative of atmen: Atme.
+null zehn Minuten nach der Tablette! (Warten - du),Warte,warten,du-imperative,Wait ten minutes after the tablet.,du-imperative of warten: Warte.
+null die Packung erst jetzt! (Öffnen - du),Öffne,öffnen,du-imperative,Open the packet only now.,du-imperative of öffnen: Öffne.
+null die nassen Socken aus! (Ziehen - du),Zieh,ziehen,du-imperative,Take off the wet socks.,du-imperative of ziehen: Zieh.
+null den Hals zu! (Decken - du),Deck,decken,du-imperative,Cover your neck.,du-imperative of decken: Deck.
+null das Knie mit einem Tuch! (Kühlen - du),Kühl,kühlen,du-imperative,Cool the knee with a cloth.,du-imperative of kühlen: Kühl.
+"null den Tee, trink ihn langsam! (Wärmen - du)",Wärm,wärmen,du-imperative,Warm the tea and drink it slowly.,du-imperative of wärmen: Wärm.
+null Sport bis Montag! (Meiden - du),Meid,meiden,du-imperative,Avoid sport until Monday.,du-imperative of meiden: Meid.
+"null die Brille, nicht die Augen! (Putzen - du)",Putz,putzen,du-imperative,"Clean the glasses, not the eyes.",du-imperative of putzen: Putz.
+"null dir Hilfe, geh nicht allein! (Holen - du)",Hol,holen,du-imperative,"Get help, do not go alone.",du-imperative of holen: Hol.
+"null sitzen, bis dir besser ist! (Bleiben - du)",Bleib,bleiben,du-imperative,Stay seated until you feel better.,du-imperative of bleiben: Bleib.
+null nach dem Essen zwanzig Minuten! (Gehen - du),Geh,gehen,du-imperative,Walk for twenty minutes after eating.,du-imperative of gehen: Geh.
